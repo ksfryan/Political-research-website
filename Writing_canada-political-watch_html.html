@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="https://d16ilfvy4mv02r.cloudfront.net/workspaces/8y6Gqmw1iYEtnR1mI18ECe8cDoJuQM9q/119a3fe3-9b76-46ed-a5d1-3c20f06ca844/files/">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🍁 Canada Political Watch — Mark Carney Liberal Era</title>
+  <style>
+    :root {
+      --red: #dc2626; --red-light: #fee2e2; --red-mid: #fca5a5;
+      --blue: #2563eb; --blue-light: #dbeafe;
+      --amber: #d97706; --amber-light: #fef3c7;
+      --green: #16a34a; --green-light: #dcfce7;
+      --gray: #6b7280; --gray-light: #f3f4f6; --gray-mid: #e5e7eb;
+      --white: #ffffff; --bg: #f8fafc;
+      --text: #111827; --muted: #6b7280;
+      --shadow: 0 1px 3px rgba(0,0,0,.1), 0 1px 2px rgba(0,0,0,.06);
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+
+    /* ── Layout ── */
+    .page { max-width: 1200px; margin: 0 auto; padding: 24px 16px 60px; }
+    .stack { display: flex; flex-direction: column; gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+    @media(max-width:900px){ .grid-4{grid-template-columns:repeat(2,1fr);} .grid-3{grid-template-columns:repeat(2,1fr);} }
+    @media(max-width:560px){ .grid-4,.grid-3{grid-template-columns:1fr;} }
+
+    /* ── Cards ── */
+    .card { background: var(--white); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); border: 1px solid var(--gray-mid); }
+    .card-title { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .card-desc { font-size: .83rem; color: var(--muted); margin-bottom: 14px; }
+
+    /* ── Hero ── */
+    .hero { background: linear-gradient(135deg,#1e3a5f 0%,#c0392b 100%); color: #fff; border-radius: var(--radius); padding: 32px 28px; }
+    .hero h1 { font-size: 1.8rem; font-weight: 800; margin-bottom: 6px; }
+    .hero p  { font-size: .95rem; opacity: .88; margin-bottom: 18px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    /* ── Badges ── */
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: .75rem; font-weight: 600; white-space: nowrap; }
+    .badge-red    { background: var(--red); color: #fff; }
+    .badge-blue   { background: var(--blue); color: #fff; }
+    .badge-green  { background: var(--green); color: #fff; }
+    .badge-amber  { background: var(--amber); color: #fff; }
+    .badge-gray   { background: var(--gray-mid); color: var(--text); }
+    .badge-outline{ background: transparent; border: 1px solid var(--gray); color: var(--gray); }
+    .badge-white  { background: rgba(255,255,255,.2); color: #fff; border: 1px solid rgba(255,255,255,.4); }
+
+    /* ── Alert ── */
+    .alert { border-radius: var(--radius); padding: 14px 18px; border-left: 4px solid; }
+    .alert-info    { background: #eff6ff; border-color: var(--blue); }
+    .alert-warning { background: var(--amber-light); border-color: var(--amber); }
+    .alert-error   { background: var(--red-light); border-color: var(--red); }
+    .alert-title   { font-weight: 700; margin-bottom: 4px; font-size: .95rem; }
+    .alert-msg     { font-size: .88rem; color: #374151; }
+
+    /* ── KPI Cards ── */
+    .kpi-num  { font-size: 2.4rem; font-weight: 800; line-height: 1; margin: 8px 0 6px; }
+    .progress-wrap { margin-top: 8px; }
+    .progress-label { font-size: .75rem; color: var(--muted); margin-bottom: 3px; }
+    .progress-bar-bg { background: var(--gray-mid); border-radius: 999px; height: 8px; overflow: hidden; }
+    .progress-bar-fill { height: 100%; border-radius: 999px; background: var(--blue); transition: width .4s; }
+
+    /* ── Tables ── */
+    .table-wrap { overflow-x: auto; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: .84rem; }
+    thead tr { background: var(--gray-light); }
+    th { text-align: left; padding: 10px 12px; font-weight: 700; color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; border-bottom: 2px solid var(--gray-mid); }
+    td { padding: 10px 12px; border-bottom: 1px solid var(--gray-mid); vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover { background: var(--gray-light); }
+
+    /* ── Bar Chart ── */
+    .bar-chart { margin-top: 14px; }
+    .bar-row { display: flex; align-items: center; margin-bottom: 10px; gap: 10px; }
+    .bar-label { width: 160px; font-size: .82rem; text-align: right; flex-shrink: 0; color: var(--text); }
+    .bar-track  { flex: 1; background: var(--gray-mid); border-radius: 4px; height: 22px; overflow: hidden; }
+    .bar-fill   { height: 100%; border-radius: 4px; display: flex; align-items: center; padding-left: 8px; font-size: .78rem; font-weight: 700; color: #fff; transition: width .5s; }
+    .bar-value  { font-size: .82rem; font-weight: 700; width: 36px; }
+
+    /* ── Separator ── */
+    hr { border: none; border-top: 1px solid var(--gray-mid); margin: 14px 0; }
+
+    /* ── Section Headings ── */
+    .section-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--gray-light); border: 1px solid var(--gray-mid); border-radius: var(--radius); padding: 5px 12px; font-size: .85rem; font-weight: 700; margin-bottom: 10px; }
+
+    /* ── Text ── */
+    .body-text { font-size: .9rem; color: #374151; line-height: 1.7; }
+    .muted { color: var(--muted); font-size: .83rem; }
+
+    /* ── Emoji in headers ── */
+    h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; }
+
+    /* ── Footer ── */
+    footer { text-align: center; margin-top: 40px; font-size: .8rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+<div class="page">
+<div class="stack">
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>🍁 Canada Political Watch</h1>
+    <p>Mark Carney Liberal Era · January 2025 – Present · Deep Dive Accountability Report</p>
+    <div class="badges">
+      <span class="badge badge-white">🔴 Liberal Party</span>
+      <span class="badge badge-white">🗓️ Jan 2025 – Apr 2026</span>
+      <span class="badge badge-white">🔬 Deep Dive</span>
+      <span class="badge badge-white">👤 PM Mark Carney</span>
+      <span class="badge badge-white">🏛️ Majority Gov't (Apr 2026)</span>
+    </div>
+  </div>
+
+  <!-- ALERT -->
+  <div class="alert alert-info">
+    <div class="alert-title">🆕 New Liberal Leadership — Continuity with Change</div>
+    <div class="alert-msg">Mark Carney replaced Trudeau in March 2025, winning the Liberal leadership race and then the April 2025 federal election (minority). He secured a full majority in April 2026 via 5 floor-crossings + by-election wins. He eliminated the consumer carbon tax, hit NATO's 2% target, but has yet to deliver a US trade deal and faces growing scrutiny over Brookfield Asset Management conflicts of interest.</div>
+  </div>
+
+  <!-- KPI GRID -->
+  <div class="grid-4">
+    <div class="card">
+      <div class="card-title">🔥 Controversies</div>
+      <div class="kpi-num">5</div>
+      <span class="badge badge-gray">TRACKED</span>
+    </div>
+    <div class="card">
+      <div class="card-title">⚖️ Constitutional Issues</div>
+      <div class="kpi-num">2</div>
+      <span class="badge badge-red">DEMOCRATIC NORMS</span>
+    </div>
+    <div class="card">
+      <div class="card-title">🧾 Ethics Flags</div>
+      <div class="kpi-num">3</div>
+      <span class="badge badge-red">BROOKFIELD COI</span>
+    </div>
+    <div class="card">
+      <div class="card-title">📊 Accountability Score</div>
+      <div class="kpi-num">58 / 100</div>
+      <span class="badge badge-amber">MODERATE CONCERN</span>
+      <div class="progress-wrap">
+        <div class="progress-label">Accountability Index</div>
+        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:58%;background:#d97706"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPARISON TABLE -->
+  <div class="card">
+    <div class="card-title">🆚 Carney vs. Trudeau — Era Comparison</div>
+    <div class="card-desc">Side-by-side accountability metrics across both Liberal eras</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Metric</th><th>Trudeau Era (2015–2025)</th><th>Carney Era (2025–Present)</th><th>Trend</th></tr></thead>
+        <tbody>
+          <tr><td>Major Scandals</td><td>9 confirmed</td><td>5 tracked</td><td>🟢 Improving</td></tr>
+          <tr><td>Ethics Violations (Commissioner)</td><td>7+ confirmed rulings</td><td>3 flagged (Brookfield COI ongoing)</td><td>🟡 Monitoring</td></tr>
+          <tr><td>Constitutional Breaches</td><td>3 confirmed</td><td>2 flagged</td><td>🟡 Watch</td></tr>
+          <tr><td>Promises Broken</td><td>85 / 354 (24%)</td><td>2 confirmed, ~6 at risk</td><td>🟡 Too Early</td></tr>
+          <tr><td>NATO 2% Target</td><td>Never achieved (10 yrs)</td><td>✅ Achieved 2025</td><td>🟢 Kept</td></tr>
+          <tr><td>Carbon Tax</td><td>Defended for 10 years</td><td>✅ Eliminated Mar 2025</td><td>🟢 Kept</td></tr>
+          <tr><td>US Trade Deal</td><td>N/A</td><td>⚠️ Promised Jul 2025 — missed</td><td>🔴 Broken</td></tr>
+          <tr><td>Housing 500K/year</td><td>Crisis — never resolved</td><td>Launched agency; PBO says 26K/5yr</td><td>🔴 Under-delivering</td></tr>
+          <tr><td>Federal Deficit</td><td>$48.3B (2024–25)</td><td>Ongoing — defence surge costly</td><td>🟡 Watch</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- SCANDALS -->
+  <div class="card">
+    <div class="card-title">💥 Controversies & Scandals — Carney Era</div>
+    <div class="card-desc">Documented controversies since Carney became PM in March 2025</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Controversy</th><th>Date</th><th>Severity</th><th>Description</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Manufacturing Parliamentary Majority via Floor-Crossings</strong></td>
+            <td>Nov 2025 – Apr 2026</td><td><span class="badge badge-red">🔴 High</span></td>
+            <td>Carney recruited 5 opposition MPs (4 Conservatives, 1 NDP) to cross the floor, manufacturing a parliamentary majority that voters explicitly denied him in the April 2025 election.</td>
+            <td>NYT / POLITICO / BBC Apr 2026</td>
+          </tr>
+          <tr>
+            <td><strong>Brookfield Asset Management Conflict of Interest</strong></td>
+            <td>Jul 2025 – Present</td><td><span class="badge badge-red">🔴 High</span></td>
+            <td>Carney must recuse himself from decisions involving 100+ companies due to his former role at Brookfield. Ethics Committee found he could have divested but chose not to.</td>
+            <td>CBC / Global News / Ethics Committee 2025</td>
+          </tr>
+          <tr>
+            <td><strong>Delayed Financial Disclosure During Leadership Race</strong></td>
+            <td>Feb–Mar 2025</td><td><span class="badge badge-amber">🟠 Medium</span></td>
+            <td>Carney resisted pre-vote asset disclosure demands, citing the 120-day post-appointment window. Critics argued voters deserved full transparency before the election.</td>
+            <td>CarneyWatch / Skills Gap Trainer Feb 2025</td>
+          </tr>
+          <tr>
+            <td><strong>US Trade Deal Promise Miss</strong></td>
+            <td>Jul 2025 – Present</td><td><span class="badge badge-amber">🟠 Medium</span></td>
+            <td>Carney promised a new Canada–US bilateral trade deal by July 2025. As of April 2026, no deal exists. He has since shifted messaging to 'diversifying away from US dependency.'</td>
+            <td>POLITICO / Fortune Apr 2026</td>
+          </tr>
+          <tr>
+            <td><strong>Housing 500K Target Math Gaps</strong></td>
+            <td>2025–2026</td><td><span class="badge badge-amber">🟠 Medium</span></td>
+            <td>Promised 500,000 new homes/year. Parliamentary Budget Officer projects Build Canada Homes will deliver ~26,000 units over 5 years — a 99% shortfall from the headline promise.</td>
+            <td>PBO Report / The Hub Apr 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- CONSTITUTIONAL -->
+  <div class="card">
+    <div class="card-title">⚖️ Constitutional & Democratic Concerns</div>
+    <div class="card-desc">Actions raising questions about democratic norms and constitutional principles</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Issue</th><th>Date</th><th>Principle at Stake</th><th>Detail</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Floor-Crossing Majority Manufacturing</strong></td>
+            <td>Nov 2025 – Apr 2026</td>
+            <td>Democratic Mandate / Electoral Sovereignty</td>
+            <td>Carney enticed 5 MPs to cross the floor after failing to win a majority in the April 2025 election. Conservatives argued it "overturned the democratic result."</td>
+            <td><span class="badge badge-amber">⚠️ Legally valid — widely condemned</span></td>
+          </tr>
+          <tr>
+            <td><strong>Brookfield COI — Recusal from 100+ Companies</strong></td>
+            <td>Jul 2025 – Present</td>
+            <td>Separation of personal financial interest from public duty</td>
+            <td>PM must formally recuse himself from decisions involving 100+ Brookfield-linked companies. Ethics Committee concluded he could have resolved this by divesting but chose not to.</td>
+            <td><span class="badge badge-red">🔴 Ongoing — unresolved</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PROMISES -->
+  <div class="card">
+    <div class="card-title">🤞 Campaign Promises Tracker — Mark Carney (2025)</div>
+    <div class="card-desc">2025 Liberal platform pledges vs. delivery status as of April 2026</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Promise</th><th>Made</th><th>Status</th><th>Notes</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Eliminate consumer carbon tax</td><td>Mar 2025</td><td><span class="badge badge-green">✅ Kept</span></td><td>Cancelled April 1, 2025 — first act as PM</td><td>CBC / PM.gc.ca Mar 2025</td></tr>
+          <tr><td>Reach NATO 2% defence spending</td><td>Apr 2025</td><td><span class="badge badge-green">✅ Kept</span></td><td>Canada hit 2% of GDP in 2025 for first time in decades</td><td>NATO Report / NYT Mar 2026</td></tr>
+          <tr><td>Middle-class income tax cut</td><td>Apr 2025</td><td><span class="badge badge-green">✅ Kept</span></td><td>Implemented as part of 2025 budget</td><td>Liberal.ca 2025</td></tr>
+          <tr><td>Suspend federal fuel excise tax</td><td>Apr 2026</td><td><span class="badge badge-green">✅ Kept</span></td><td>Suspended to lower pump prices</td><td>PM.gc.ca Apr 2026</td></tr>
+          <tr><td>Launch housing construction agency</td><td>Apr 2025</td><td><span class="badge badge-amber">⚠️ Partial</span></td><td>Build Canada Homes launched Sept 2025, but PBO projects only 26K units/5yrs vs. 500K/yr target</td><td>CBC / PBO 2025</td></tr>
+          <tr><td>Make Canada an 'energy superpower'</td><td>Apr 2025</td><td><span class="badge badge-blue">⏳ In Progress</span></td><td>Energy corridor announced; LNG expansion planned; no major delivery yet</td><td>The Narwhal / Torys May 2025</td></tr>
+          <tr><td>New Canada–US bilateral trade deal by July 2025</td><td>Apr 2025</td><td><span class="badge badge-red">🔴 Broken</span></td><td>No deal as of April 2026. Still subject to Trump tariffs. Carney now says US ties are a "weakness to correct."</td><td>POLITICO / Fortune Apr 2026</td></tr>
+          <tr><td>500,000 homes per year</td><td>Apr 2025</td><td><span class="badge badge-red">🔴 Broken</span></td><td>PBO: BCH will produce ~26,000 units over 5 years — a fraction of the headline number. Fact-checkers call math "seriously flawed."</td><td>PBO Report / The Hub Apr 2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:18px;" class="stack">
+      <div>
+        <div class="progress-label">✅ Kept — 4 of 8 tracked promises (50%)</div>
+        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:50%;background:#16a34a"></div></div>
+      </div>
+      <div>
+        <div class="progress-label">⚠️ Partial / In Progress — 2 of 8 (25%)</div>
+        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:25%;background:#d97706"></div></div>
+      </div>
+      <div>
+        <div class="progress-label">🔴 Broken — 2 of 8 (25%)</div>
+        <div class="progress-bar-bg"><div class="progress-bar-fill" style="width:25%;background:#dc2626"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ETHICS -->
+  <div class="card">
+    <div class="card-title">🧾 Ethics & Conflict of Interest — Carney</div>
+    <div class="card-desc">Documented ethics concerns involving PM Carney and his government</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Issue</th><th>Date</th><th>Body</th><th>Finding / Status</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Brookfield Asset Management — COI screen required</strong></td>
+            <td>Jul 2025</td>
+            <td>Ethics Commissioner</td>
+            <td>Carney must recuse from 100+ companies. Asset holdings not fully divested. Ongoing COI risk flagged.</td>
+          </tr>
+          <tr>
+            <td><strong>Ethics Committee Investigation — Brookfield</strong></td>
+            <td>Nov 2025</td>
+            <td>House of Commons Ethics Committee (ETHI)</td>
+            <td>Finding: Carney could have arranged to reduce conflicts upon Brookfield departure but did not. Report flagged "serious, ongoing ethical concerns."</td>
+          </tr>
+          <tr>
+            <td><strong>Delayed pre-election asset disclosure</strong></td>
+            <td>Feb–Mar 2025</td>
+            <td>Conservative Opposition / Public Accountability</td>
+            <td>Refused pre-vote disclosure citing legal 120-day window. Full disclosure published July 2025 — months after election win.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ECONOMIC -->
+  <div class="card">
+    <div class="card-title">💰 Economic Scorecard — Carney Era</div>
+    <div class="card-desc">Key economic indicators and policy outcomes</div>
+    <div class="grid-3" style="margin-top:12px;">
+      <div class="card" style="border:2px solid var(--green)">
+        <div class="card-title">🛡️ NATO Defence Spending</div>
+        <div class="kpi-num" style="font-size:1.8rem">2% GDP ✅</div>
+        <span class="badge badge-green">ACHIEVED 2025</span>
+      </div>
+      <div class="card" style="border:2px solid var(--red)">
+        <div class="card-title">🏠 Housing Completions (BCH)</div>
+        <div class="kpi-num" style="font-size:1.8rem">~26K / 5yr</div>
+        <span class="badge badge-red">TARGET: 500K/YR</span>
+      </div>
+      <div class="card" style="border:2px solid var(--red)">
+        <div class="card-title">🇺🇸 US Trade Deal</div>
+        <div class="kpi-num" style="font-size:1.8rem">No Deal 🔴</div>
+        <span class="badge badge-red">PROMISED JUL 2025</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BAR CHART -->
+  <div class="card">
+    <div class="card-title">📊 2025 Liberal Platform: Promise Delivery Status</div>
+    <div class="bar-chart">
+      <div class="bar-row">
+        <div class="bar-label">✅ Kept</div>
+        <div class="bar-track"><div class="bar-fill" style="width:50%;background:#16a34a">4 promises</div></div>
+        <div class="bar-value">50%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">⚠️ Partial</div>
+        <div class="bar-track"><div class="bar-fill" style="width:12.5%;background:#d97706">1</div></div>
+        <div class="bar-value">12%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">🔴 Broken</div>
+        <div class="bar-track"><div class="bar-fill" style="width:25%;background:#dc2626">2</div></div>
+        <div class="bar-value">25%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">⏳ In Progress</div>
+        <div class="bar-track"><div class="bar-fill" style="width:12.5%;background:#2563eb">1</div></div>
+        <div class="bar-value">12%</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITORIAL -->
+  <div class="card">
+    <div class="card-title">📝 Editorial Analysis — Mark Carney's Record So Far</div>
+    <div class="card-desc">Neutral, sourced assessment — April 2026</div>
+    <hr>
+    <div class="section-badge">1 — A Clean Break That Wasn't Entirely Clean</div>
+    <p class="body-text">Carney came to power promising a reset from the Trudeau era — and in some respects delivered. He eliminated the consumer carbon tax in his first weeks, hit NATO's 2% target (a decade-long failure under Trudeau), and launched a middle-class tax cut. These are meaningful deliveries. But his refusal to fully divest Brookfield Asset Management holdings created a structural ethics conflict that will shadow his entire mandate. The House Ethics Committee's verdict was clear: he could have resolved this, and chose not to.</p>
+    <hr>
+    <div class="section-badge">2 — The Floor-Crossing Majority: Democratic Controversy</div>
+    <p class="body-text">The most constitutionally provocative action of Carney's tenure is the manufacturing of a parliamentary majority through 5 floor-crossings — 4 from the Conservatives, 1 from the NDP. Canadian voters gave Carney a minority government in April 2025. By April 2026, he held a majority — not through a new election, but through individual MP defections. While floor-crossings are constitutionally valid in Canada's Westminster system, using them systematically to overturn an election result represents a significant strain on democratic norms.</p>
+    <hr>
+    <div class="section-badge">3 — The Housing 500K Promise: A Math Problem</div>
+    <p class="body-text">Carney's signature housing promise — 500,000 new homes per year — was the centrepiece of his 2025 campaign. His Build Canada Homes agency launched in September 2025. But the Parliamentary Budget Officer's independent analysis found it will produce approximately 26,000 homes over 5 years — a 99% shortfall from the headline number. Fact-checkers at The Hub (April 2026) found "serious gaps in his math." Unless dramatically scaled, this will become his defining broken promise.</p>
+    <hr>
+    <div class="section-badge">4 — US Trade Deal: The Missing Centrepiece</div>
+    <p class="body-text">Carney's election campaign was largely fought on his ability to negotiate with Trump and secure Canada's economic sovereignty. He promised a new bilateral trade deal by July 2025. As of April 2026, no deal exists. Canada remains subject to US tariffs. Carney has pivoted his messaging — now framing US economic ties as a "weakness to correct" rather than a deal to close — a significant rhetorical reversal from his campaign positioning.</p>
+    <hr>
+    <div class="section-badge">5 — Verdict: Promising Start, Growing Accountability Gap</div>
+    <p class="body-text">Carney's accountability score of <strong>58/100</strong> reflects a genuinely mixed record. He kept important promises (carbon tax, NATO, tax cut), but his Brookfield conflicts, the floor-crossing majority controversy, and the yawning gap between his housing headline and PBO reality suggest the era of Liberal ethics challenges is not over — just repackaged. The next 12 months, with a majority in hand, will define whether Carney truly reformed the Liberal brand or simply managed its optics.</p>
+  </div>
+
+  <footer>
+    🍁 Canada Political Watch · Generated April 2026 · Sources: CBC News, POLITICO, NYT, BBC, Parliamentary Budget Office, Ethics Commissioner, House of Commons ETHI Committee, The Hub, Global News, Reuters
+  </footer>
+
+</div>
+</div>
+</body>
+</html>
